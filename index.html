@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Christian Beguer · Preparador físico</title>
-<meta name="description" content="Christian Beguer Baigorri · Preparador físico, entrenador UEFA Pro y analista de rendimiento. Selección de Panamá 2020–2026 (Copa Oro 2023, Mundial 2026), Selección Española Sub-19/Sub-20, Union Saint-Gilloise y FC Banants.">
+<meta name="description" content="Christian Beguer Baigorri · Preparador físico y científico del deporte en fútbol profesional. Seis años en una selección nacional y experiencia en selecciones de base, clubes europeos y competición internacional. UEFA Pro. Selección de Panamá, Selección Española Sub-19/Sub-20, Union Saint-Gilloise y FC Banants.">
 <meta name="author" content="Christian Beguer Baigorri">
 <meta name="keywords" content="Christian Beguer, preparador físico, fitness coach, head of performance, sport scientist, UEFA Pro, Selección de Panamá, fútbol">
 <meta name="theme-color" content="#0d0d0f">
 <link rel="icon" href="img/favicon.png">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Christian Beguer Baigorri · Preparador físico · UEFA Pro">
-<meta property="og:description" content="Preparador físico, entrenador UEFA Pro y analista de rendimiento. Seis años en la Selección de Panamá. Fitness coach, UEFA Pro coach and performance analyst.">
+<meta property="og:description" content="Preparador físico y científico del deporte en fútbol profesional. Seis años en una selección nacional y experiencia en selecciones de base, clubes europeos y competición internacional.">
 <meta property="og:image" content="https://christianbeguer.github.io/Christianbeguer/img/og.jpg">
 <meta property="og:url" content="https://christianbeguer.github.io/Christianbeguer/">
 <link rel="canonical" href="https://christianbeguer.github.io/Christianbeguer/">
@@ -68,7 +68,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(40px,6vw,80px) 0}
 .hero h1{font-size:clamp(44px,6vw,78px);font-weight:800;letter-spacing:-.01em}
-.hero h1 span{display:block;color:var(--mut);font-weight:500;font-size:clamp(18px,1.7vw,22px);max-width:34ch;letter-spacing:0;margin-top:14px;line-height:1.3}
+.hero h1 span{display:block;color:var(--mut);font-weight:500;font-size:clamp(18px,1.7vw,22px);max-width:42ch;letter-spacing:0;margin-top:14px;line-height:1.3}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
 .tag{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--ink);background:var(--card)}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -139,6 +139,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 /* sobre mi */
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
 .about p{color:var(--mut)}
+.aboutpic{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3.2}.aboutpic img{width:100%;height:100%;object-fit:cover}
+.areas-t{font-size:22px;margin:28px 0 14px;color:var(--ink)}
+.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.areas li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px 12px 38px;font-size:15px;line-height:1.35}
+.areas li::before{content:"";position:absolute;left:14px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:3px;background:var(--acc)}
+@media(max-width:600px){.areas{grid-template-columns:minmax(0,1fr)}}
 .cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
 .card .y{color:var(--acc);font-weight:600;font-size:14px;margin-bottom:6px}
@@ -234,7 +240,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
  <div class="hero">
   <div>
    <p class="eyebrow" data-en="Physical performance · Professional football">Rendimiento físico · Fútbol profesional</p>
-   <h1>Christian Beguer Baigorri<span data-en="Fitness coach, UEFA Pro coach and performance analyst. Six years with the Panama national team, from the Gold Cup final to qualifying for the 2026 World Cup.">Preparador físico, entrenador UEFA Pro y analista de rendimiento. Seis años en la Selección de Panamá, de la final de la Copa Oro a la clasificación para el Mundial 2026.</span></h1>
+   <h1>Christian Beguer Baigorri<span data-en="Fitness coach and sport scientist in professional football. Six years with a senior national team and experience with youth national teams, European clubs and international competition.">Preparador físico y científico del deporte en fútbol profesional. Seis años en una selección nacional y experiencia en selecciones de base, clubes europeos y competición internacional.</span></h1>
    <div class="tags">
     <span class="tag" data-en="UEFA Pro Licence">Licencia UEFA Pro</span>
     <span class="tag" data-en="UKSCA accredited">Acreditación UKSCA</span>
@@ -293,10 +299,22 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
    <div>
     <p class="eyebrow" data-en="About me">Sobre mí</p>
     <h2 data-en="From grassroots to the World Cup">Del fútbol base al Mundial</h2>
+    <figure class="aboutpic"><img src="img/usg-sesion.jpg" alt="Christian Beguer dirigiendo una sesión con balón" data-en-alt="Christian Beguer leading a ball-based session"></figure>
    </div>
    <div>
     <p data-en="I have been a fitness coach since 2007, always in football, working through every level from academy to professional football and national teams.">Soy preparador físico desde 2007, siempre ligado al fútbol, y he pasado por todas las categorías: desde el fútbol base hasta el fútbol profesional y las selecciones nacionales.</p>
     <p data-en="I specialise in planning and organising training, load monitoring with GPS, performance optimisation, injury prevention and performance analysis as a sport scientist. I also hold the UEFA Pro Licence, which lets me understand training from the head coach's perspective.">Estoy especializado en la planificación y organización del entrenamiento, el control de carga con GPS, la optimización del rendimiento, la prevención de lesiones y el análisis de rendimiento como sport scientist. Además tengo la Licencia UEFA Pro, que me permite entender el entrenamiento desde la mirada del primer entrenador.</p>
+    <h3 class="areas-t" data-en="Areas of expertise">Áreas de especialización</h3>
+    <ul class="areas">
+     <li data-en="High-performance physical preparation">Preparación física de alto rendimiento</li>
+     <li data-en="Optimising competitive performance">Optimización del rendimiento competitivo</li>
+     <li data-en="Injury prevention and rehabilitation">Prevención y readaptación de lesiones</li>
+     <li data-en="Load planning">Planificación de cargas</li>
+     <li data-en="Physical performance monitoring">Control del rendimiento físico</li>
+     <li data-en="Competition-specific preparation">Preparación específica para competición</li>
+     <li data-en="Individualised work with professional footballers">Trabajo individualizado con futbolistas profesionales</li>
+     <li data-en="Coordination with coaching staff and medical services">Coordinación con cuerpo técnico y servicios médicos</li>
+    </ul>
    </div>
   </div>
   <div class="cards3" id="degrees"></div>
@@ -315,8 +333,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <section id="metodologia" class="band">
  <div class="wrap">
-  <p class="eyebrow" data-en="My methodology">Mi metodología</p>
-  <h2 data-en="Football first: the physical work lives inside the game.">Primero el fútbol: lo físico vive dentro del juego.</h2>
+  <p class="eyebrow" data-en="Methodology">Metodología</p>
+  <h2 data-en="Training philosophy">Filosofía de entrenamiento</h2>
+  <p class="lead" style="margin-top:18px;font-size:18px" data-en="A methodology built on optimising physical performance, preventing injuries and the all-round preparation of the elite footballer, adapting every plan to the competitive needs of the team and the player.">Metodología basada en la optimización del rendimiento físico, la prevención de lesiones y la preparación integral del futbolista de alto nivel, adaptando cada planificación a las necesidades competitivas del equipo y del jugador.</p>
   <div class="grid6" id="principles"></div>
   <div id="trabajo" style="margin-top:72px">
    <p class="eyebrow" data-en="My work">Mi trabajo</p>
