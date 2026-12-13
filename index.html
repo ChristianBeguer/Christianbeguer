@@ -106,6 +106,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .detail{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border:1px solid var(--acc);border-radius:20px;overflow:hidden;background:var(--card);margin-top:22px}
 .detail .pic{min-height:340px;background:var(--card2)}
 .detail .pic img{width:100%;height:100%;object-fit:cover}
+.detail .pic{position:relative}
+.detail .pic figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.gal{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.gal button{width:84px;height:60px;padding:0;border-radius:8px;overflow:hidden;border:2px solid var(--line);background:none;cursor:pointer;opacity:.7}
+.gal button[aria-pressed=true]{border-color:var(--acc);opacity:1}
+.gal button img{width:100%;height:100%;object-fit:cover}
+
 .detail .txt{padding:clamp(24px,4vw,48px)}
 .pill{display:inline-block;background:var(--acc);color:var(--acc-ink);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:4px 10px;margin-bottom:16px}
 .detail h3{font-size:clamp(26px,3vw,36px);font-weight:800}
@@ -378,11 +385,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 {
 /* ── CONTENIDO EDITABLE ── cada texto: {es:'…', en:'…'} */
 const STAGES=[
- {m:'IZ',e:'izarra',club:'C.D. Izarra',years:'2014–15',lvl:{es:'Tercera → 2ªB',en:'Tier 4 → Tier 3'},pill:{es:'Primer entrenador',en:'Head coach'},
-  role:{es:'Entrenador · Tercera División, Grupo 15',en:'Head coach · Spanish Tercera División, Group 15'},img:'campo.jpg',
+ {m:'IZ',e:'izarra',gal:[{f:'izarra-ascenso.jpg',es:'Celebración del ascenso a Segunda B',en:'Celebrating promotion to Segunda B'},{f:'izarra-staff.jpg',es:'Cuerpo técnico',en:'Coaching staff'},{f:'izarra-bandera.jpg',es:'Celebración del ascenso con el presidente',en:'Promotion celebration with the club president'}],club:'C.D. Izarra',years:'2014–15',lvl:{es:'Tercera → 2ªB',en:'Tier 4 → Tier 3'},pill:{es:'Primer entrenador',en:'Head coach'},
+  role:{es:'Entrenador · Tercera División, Grupo 15',en:'Head coach · Spanish Tercera División, Group 15'},img:'izarra-ascenso.jpg',
   pts:{es:['Ascenso de categoría a Segunda División B.','Dirección del equipo como primer entrenador.'],en:['Promotion to Segunda División B.','Led the team as head coach.']},chips:[]},
- {m:'BAN',e:'banants',club:'FC Banants',years:'2016–18',lvl:{es:'1ª división',en:'Top flight'},pill:{es:'Armenia · Premier League',en:'Armenia · Premier League'},
-  role:{es:'Preparador físico del primer equipo · Entrenador del filial · Sport scientist de la academia',en:'First-team fitness coach · Reserve team head coach · Academy sport scientist'},img:'campo.jpg',
+ {m:'BAN',e:'banants',gal:[{f:'banants-banquillo.jpg',es:'En el banquillo del FC Banants',en:'On the FC Banants bench'},{f:'banants-staff.jpg',es:'Con el cuerpo técnico en el entrenamiento',en:'With the coaching staff in training'}],club:'FC Banants',years:'2016–18',lvl:{es:'1ª división',en:'Top flight'},pill:{es:'Armenia · Premier League',en:'Armenia · Premier League'},
+  role:{es:'Preparador físico del primer equipo · Entrenador del filial · Sport scientist de la academia',en:'First-team fitness coach · Reserve team head coach · Academy sport scientist'},img:'banants-banquillo.jpg',
   pts:{es:['Preparador físico del primer equipo en la Premier League armenia.','Entrenador de FC Banants II (Primera División de Armenia).','Sport scientist de la academia.','Previa de la UEFA Europa League 2016.'],en:['First-team fitness coach in the Armenian Premier League.','Head coach of FC Banants II (Armenian First League).','Academy sport scientist.','UEFA Europa League qualifying 2016.']},chips:['UEFA Europa League']},
  {m:'USG',e:'usg',club:'Union Saint-Gilloise',years:'2019–20',lvl:{es:'2ª división',en:'2nd tier'},pill:{es:'Bélgica · Proximus League',en:'Belgium · Proximus League'},
   role:{es:'Preparador físico y analista de rivales · Entrenador: Thomas Christiansen',en:'Fitness coach and opposition analyst · Head coach: Thomas Christiansen'},img:'campo.jpg',
@@ -465,7 +472,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const $=id=>document.getElementById(id);
 const ext=u=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${L==='es'?'Ver más →':'Read more →'}</a>`:'';
 const renderDetail=()=>{const s=STAGES[sel];
- $('detail').innerHTML=`<div class="pic"><img src="img/${s.img}" alt="${esc(tx(s.club))}"></div><div class="txt">${s.e?`<div class="dcrest"><img src="img/escudos/${s.e}.png" alt="${esc(tx(s.club))}"></div>`:''}<span class="pill">${esc(tx(s.pill))}</span><h3>${esc(tx(s.club))}</h3><p class="role">${esc(tx(s.role))} · ${esc(s.years)}</p><ul>${tx(s.pts).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${s.chips.length?`<div class="chips">${s.chips.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div>`:''}</div>`;
+ $('detail').innerHTML=`<figure class="pic" style="margin:0"><img id="dimg" src="img/${s.gal?s.gal[0].f:s.img}" alt="${esc(s.gal?tx(s.gal[0]):tx(s.club))}">${s.gal?`<figcaption id="dcap">${esc(tx(s.gal[0]))}</figcaption>`:''}</figure><div class="txt">${s.e?`<div class="dcrest"><img src="img/escudos/${s.e}.png" alt="${esc(tx(s.club))}"></div>`:''}<span class="pill">${esc(tx(s.pill))}</span><h3>${esc(tx(s.club))}</h3><p class="role">${esc(tx(s.role))} · ${esc(s.years)}</p><ul>${tx(s.pts).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${s.chips.length?`<div class="chips">${s.chips.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div>`:''}${s.gal?`<div class="gal">${s.gal.map((g,k)=>`<button type="button" data-g="${k}" aria-pressed="${k===0}" aria-label="${esc(tx(g))}"><img src="img/${g.f}" alt=""></button>`).join('')}</div>`:''}</div>`;
  document.querySelectorAll('.stg').forEach((b,i)=>b.setAttribute('aria-selected',i===sel));};
 const render=()=>{
  const tl=$('tl');tl.style.setProperty('--n',STAGES.length);
@@ -488,6 +495,7 @@ const setLang=l=>{L=l;document.documentElement.lang=l;
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
  $('note').textContent='';render();
  try{const u=new URL(location.href);if(l==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u)}catch(e){}};
+$('detail').addEventListener('click',e=>{const b=e.target.closest('.gal button');if(!b)return;const g=STAGES[sel].gal[+b.dataset.g];$('dimg').src='img/'+g.f;$('dimg').alt=tx(g);$('dcap').textContent=tx(g);document.querySelectorAll('.gal button').forEach(x=>x.setAttribute('aria-pressed',x===b));});
 $('tl').addEventListener('click',e=>{const b=e.target.closest('.stg');if(b){sel=+b.dataset.i;renderDetail();}});
 $('tl').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;sel=(sel+(e.key==='ArrowRight'?1:-1)+STAGES.length)%STAGES.length;renderDetail();document.querySelectorAll('.stg')[sel].focus();});
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
