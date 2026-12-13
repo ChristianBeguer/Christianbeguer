@@ -1,0 +1,1056 @@
+{
+ "email": "gutividal@hotmail.com",
+ "texts": {
+  "top.1": {
+   "sec": "Menú y cabecera",
+   "es": "Inicio",
+   "en": "Home"
+  },
+  "top.2": {
+   "sec": "Menú y cabecera",
+   "es": "Trayectoria",
+   "en": "Career"
+  },
+  "top.3": {
+   "sec": "Menú y cabecera",
+   "es": "Sobre mí",
+   "en": "About"
+  },
+  "top.4": {
+   "sec": "Menú y cabecera",
+   "es": "Metodología",
+   "en": "Methodology"
+  },
+  "top.5": {
+   "sec": "Menú y cabecera",
+   "es": "Docencia",
+   "en": "Teaching"
+  },
+  "top.6": {
+   "sec": "Menú y cabecera",
+   "es": "Contacto",
+   "en": "Contact"
+  },
+  "inicio.1": {
+   "sec": "Portada",
+   "es": "Rendimiento físico · Fútbol profesional",
+   "en": "Physical performance · Professional football"
+  },
+  "inicio.2": {
+   "sec": "Portada",
+   "es": "Preparador físico y científico del deporte en fútbol profesional. Seis años en una selección nacional y experiencia en selecciones de base, clubes europeos y competición internacional.",
+   "en": "Fitness coach and sport scientist in professional football. Six years with a senior national team and experience with youth national teams, European clubs and international competition."
+  },
+  "inicio.3": {
+   "sec": "Portada",
+   "es": "Licencia UEFA Pro",
+   "en": "UEFA Pro Licence"
+  },
+  "inicio.4": {
+   "sec": "Portada",
+   "es": "Acreditación UKSCA",
+   "en": "UKSCA accredited"
+  },
+  "inicio.5": {
+   "sec": "Portada",
+   "es": "Sport scientist",
+   "en": "Sport scientist"
+  },
+  "inicio.6": {
+   "sec": "Portada",
+   "es": "Inglés C1",
+   "en": "English C1"
+  },
+  "inicio.7": {
+   "sec": "Portada",
+   "es": "Ver trayectoria",
+   "en": "See my career"
+  },
+  "inicio.8": {
+   "sec": "Portada",
+   "es": "Ver mi trabajo",
+   "en": "See my work"
+  },
+  "inicio.9": {
+   "sec": "Portada",
+   "es": "Contactar",
+   "en": "Get in touch"
+  },
+  "inicio.10": {
+   "sec": "Portada",
+   "es": "Selección de Panamá",
+   "en": "Panama national team"
+  },
+  "inicio.11": {
+   "sec": "Portada",
+   "es": "preparador físico en fútbol desde",
+   "en": "fitness coach in football since"
+  },
+  "inicio.12": {
+   "sec": "Portada",
+   "es": "años con Panamá (2020–2026)",
+   "en": "years with Panama (2020–2026)"
+  },
+  "inicio.13": {
+   "sec": "Portada",
+   "es": "fases finales de Liga de Naciones y Copa Oro",
+   "en": "CONCACAF Nations League & Gold Cup final phases"
+  },
+  "inicio.14": {
+   "sec": "Portada",
+   "es": "clasificación al Mundial",
+   "en": "World Cup qualification"
+  },
+  "trayectoria.1": {
+   "sec": "Trayectoria",
+   "es": "Trayectoria",
+   "en": "Career"
+  },
+  "trayectoria.2": {
+   "sec": "Trayectoria",
+   "es": "Experiencia en el fútbol profesional",
+   "en": "Experience in professional football"
+  },
+  "trayectoria.3": {
+   "sec": "Trayectoria",
+   "es": "Pulsa (o toca) cada etapa para ver el detalle.",
+   "en": "Click (or tap) each stage to see the details."
+  },
+  "trayectoria.4": {
+   "sec": "Trayectoria",
+   "es": "Etapas anteriores (2005–2015)",
+   "en": "Earlier stages (2005–2015)"
+  },
+  "logros.1": {
+   "sec": "Logros",
+   "es": "Logros",
+   "en": "Achievements"
+  },
+  "logros.2": {
+   "sec": "Logros",
+   "es": "Resultados que avalan el trabajo",
+   "en": "Results that back the work"
+  },
+  "sobre-mi.1": {
+   "sec": "Sobre mí",
+   "es": "Sobre mí",
+   "en": "About me"
+  },
+  "sobre-mi.2": {
+   "sec": "Sobre mí",
+   "es": "Del fútbol base al Mundial",
+   "en": "From grassroots to the World Cup"
+  },
+  "sobre-mi.3": {
+   "sec": "Sobre mí",
+   "es": "Soy preparador físico desde 2007, siempre ligado al fútbol, y he pasado por todas las categorías: desde el fútbol base hasta el fútbol profesional y las selecciones nacionales.",
+   "en": "I have been a fitness coach since 2007, always in football, working through every level from academy to professional football and national teams."
+  },
+  "sobre-mi.4": {
+   "sec": "Sobre mí",
+   "es": "Estoy especializado en la planificación y organización del entrenamiento, el control de carga con GPS, la optimización del rendimiento, la prevención de lesiones y el análisis de rendimiento como sport scientist. Además tengo la Licencia UEFA Pro, que me permite entender el entrenamiento desde la mirada del primer entrenador.",
+   "en": "I specialise in planning and organising training, load monitoring with GPS, performance optimisation, injury prevention and performance analysis as a sport scientist. I also hold the UEFA Pro Licence, which lets me understand training from the head coach's perspective."
+  },
+  "sobre-mi.5": {
+   "sec": "Sobre mí",
+   "es": "Áreas de especialización",
+   "en": "Areas of expertise"
+  },
+  "sobre-mi.6": {
+   "sec": "Sobre mí",
+   "es": "Preparación física de alto rendimiento",
+   "en": "High-performance physical preparation"
+  },
+  "sobre-mi.7": {
+   "sec": "Sobre mí",
+   "es": "Optimización del rendimiento competitivo",
+   "en": "Optimising competitive performance"
+  },
+  "sobre-mi.8": {
+   "sec": "Sobre mí",
+   "es": "Prevención y readaptación de lesiones",
+   "en": "Injury prevention and rehabilitation"
+  },
+  "sobre-mi.9": {
+   "sec": "Sobre mí",
+   "es": "Planificación de cargas",
+   "en": "Load planning"
+  },
+  "sobre-mi.10": {
+   "sec": "Sobre mí",
+   "es": "Control del rendimiento físico",
+   "en": "Physical performance monitoring"
+  },
+  "sobre-mi.11": {
+   "sec": "Sobre mí",
+   "es": "Preparación específica para competición",
+   "en": "Competition-specific preparation"
+  },
+  "sobre-mi.12": {
+   "sec": "Sobre mí",
+   "es": "Trabajo individualizado con futbolistas profesionales",
+   "en": "Individualised work with professional footballers"
+  },
+  "sobre-mi.13": {
+   "sec": "Sobre mí",
+   "es": "Coordinación con cuerpo técnico y servicios médicos",
+   "en": "Coordination with coaching staff and medical services"
+  },
+  "sobre-mi.14": {
+   "sec": "Sobre mí",
+   "es": "Otras titulaciones y cargos",
+   "en": "Other qualifications and roles"
+  },
+  "sobre-mi.15": {
+   "sec": "Sobre mí",
+   "es": "Herramientas",
+   "en": "Tools"
+  },
+  "metodologia.1": {
+   "sec": "Metodología",
+   "es": "Metodología",
+   "en": "Methodology"
+  },
+  "metodologia.2": {
+   "sec": "Metodología",
+   "es": "Filosofía de entrenamiento",
+   "en": "Training philosophy"
+  },
+  "metodologia.3": {
+   "sec": "Metodología",
+   "es": "Metodología basada en la optimización del rendimiento físico, la prevención de lesiones y la preparación integral del futbolista de alto nivel, adaptando cada planificación a las necesidades competitivas del equipo y del jugador.",
+   "en": "A methodology built on optimising physical performance, preventing injuries and the all-round preparation of the elite footballer, adapting every plan to the competitive needs of the team and the player."
+  },
+  "metodologia.4": {
+   "sec": "Metodología",
+   "es": "Mi trabajo",
+   "en": "My work"
+  },
+  "metodologia.5": {
+   "sec": "Metodología",
+   "es": "Mira cómo trabajo",
+   "en": "See how I work"
+  },
+  "metodologia.6": {
+   "sec": "Metodología",
+   "es": "Estudios",
+   "en": "Studies"
+  },
+  "formacion.1": {
+   "sec": "Docencia",
+   "es": "Charlas y docencia",
+   "en": "Talks and teaching"
+  },
+  "formacion.2": {
+   "sec": "Docencia",
+   "es": "Compartir conocimiento con entrenadores",
+   "en": "Sharing knowledge with coaches"
+  },
+  "formacion.3": {
+   "sec": "Docencia",
+   "es": "Profesor en los cursos de Entrenador de Fútbol Nivel 1, 2 y 3 (preparación física, técnica y entrenamiento deportivo) y ponente para federaciones y centros de formación.",
+   "en": "Lecturer on Level 1, 2 and 3 football coaching courses (fitness, technique and training) and speaker for federations and training centres."
+  },
+  "contacto.1": {
+   "sec": "Contacto",
+   "es": "Contacto",
+   "en": "Contact"
+  },
+  "contacto.2": {
+   "sec": "Contacto",
+   "es": "Hablemos",
+   "en": "Let's talk"
+  },
+  "contacto.3": {
+   "sec": "Contacto",
+   "es": "Para clubes, federaciones y cuerpos técnicos.",
+   "en": "For clubs, federations and coaching staffs."
+  },
+  "contacto.4": {
+   "sec": "Contacto",
+   "es": "Responsable de rendimiento / preparador físico para clubes y selecciones",
+   "en": "Head of performance / fitness coach for clubs and national teams"
+  },
+  "contacto.5": {
+   "sec": "Contacto",
+   "es": "Proyectos de control de carga y análisis de rendimiento",
+   "en": "Load monitoring and performance analysis projects"
+  },
+  "contacto.6": {
+   "sec": "Contacto",
+   "es": "Clinics y formaciones para entrenadores",
+   "en": "Clinics and courses for coaches"
+  },
+  "contacto.7": {
+   "sec": "Contacto",
+   "es": "Descargar CV",
+   "en": "Download CV"
+  },
+  "contacto.8": {
+   "sec": "Contacto",
+   "es": "Nombre",
+   "en": "Name"
+  },
+  "contacto.9": {
+   "sec": "Contacto",
+   "es": "Motivo",
+   "en": "Reason"
+  },
+  "contacto.10": {
+   "sec": "Contacto",
+   "es": "Club o selección",
+   "en": "Club or national team"
+  },
+  "contacto.11": {
+   "sec": "Contacto",
+   "es": "Clinic o formación",
+   "en": "Clinic or course"
+  },
+  "contacto.12": {
+   "sec": "Contacto",
+   "es": "Otro",
+   "en": "Other"
+  },
+  "contacto.13": {
+   "sec": "Contacto",
+   "es": "Club o entidad (opcional)",
+   "en": "Club or organisation (optional)"
+  },
+  "contacto.14": {
+   "sec": "Contacto",
+   "es": "Mensaje",
+   "en": "Message"
+  },
+  "contacto.15": {
+   "sec": "Contacto",
+   "es": "Enviar mensaje",
+   "en": "Send message"
+  },
+  "footer.1": {
+   "sec": "Pie de página",
+   "es": "Preparador físico · UEFA Pro · Analista de rendimiento",
+   "en": "Fitness coach · UEFA Pro · Performance analyst"
+  }
+ },
+ "stages": [
+  {
+   "club": "C.D. Izarra",
+   "years": "2014–15",
+   "lvl": {
+    "es": "Tercera → 2ªB",
+    "en": "Tier 4 → Tier 3"
+   },
+   "pill": {
+    "es": "Primer entrenador",
+    "en": "Head coach"
+   },
+   "role": {
+    "es": "Entrenador · Tercera División, Grupo 15",
+    "en": "Head coach · Spanish Tercera División, Group 15"
+   },
+   "pts": {
+    "es": [
+     "Ascenso de categoría a Segunda División B.",
+     "Dirección del equipo como primer entrenador."
+    ],
+    "en": [
+     "Promotion to Segunda División B.",
+     "Led the team as head coach."
+    ]
+   },
+   "chips": [],
+   "e": "izarra",
+   "m": "IZ",
+   "img": "izarra-ascenso.jpg",
+   "gal": [
+    {
+     "f": "izarra-ascenso.jpg",
+     "es": "Celebración del ascenso a Segunda B",
+     "en": "Celebrating promotion to Segunda B"
+    },
+    {
+     "f": "izarra-staff.jpg",
+     "es": "Cuerpo técnico",
+     "en": "Coaching staff"
+    },
+    {
+     "f": "izarra-bandera.jpg",
+     "es": "Celebración del ascenso con el presidente",
+     "en": "Promotion celebration with the club president"
+    }
+   ]
+  },
+  {
+   "club": "FC Banants",
+   "years": "2016–18",
+   "lvl": {
+    "es": "1ª división",
+    "en": "Top flight"
+   },
+   "pill": {
+    "es": "Armenia · Premier League",
+    "en": "Armenia · Premier League"
+   },
+   "role": {
+    "es": "Preparador físico del primer equipo · Entrenador del filial · Sport scientist de la academia",
+    "en": "First-team fitness coach · Reserve team head coach · Academy sport scientist"
+   },
+   "pts": {
+    "es": [
+     "Preparador físico del primer equipo en la Premier League armenia.",
+     "Entrenador de FC Banants II (Primera División de Armenia).",
+     "Sport scientist de la academia.",
+     "Previa de la UEFA Europa League 2016."
+    ],
+    "en": [
+     "First-team fitness coach in the Armenian Premier League.",
+     "Head coach of FC Banants II (Armenian First League).",
+     "Academy sport scientist.",
+     "UEFA Europa League qualifying 2016."
+    ]
+   },
+   "chips": [
+    "UEFA Europa League"
+   ],
+   "e": "banants",
+   "m": "BAN",
+   "img": "banants-banquillo.jpg",
+   "gal": [
+    {
+     "f": "banants-banquillo.jpg",
+     "es": "En el banquillo del FC Banants",
+     "en": "On the FC Banants bench"
+    },
+    {
+     "f": "banants-staff.jpg",
+     "es": "Con el cuerpo técnico en el entrenamiento",
+     "en": "With the coaching staff in training"
+    }
+   ]
+  },
+  {
+   "club": "Union Saint-Gilloise",
+   "years": "2019–20",
+   "lvl": {
+    "es": "2ª división",
+    "en": "2nd tier"
+   },
+   "pill": {
+    "es": "Bélgica · Proximus League",
+    "en": "Belgium · Proximus League"
+   },
+   "role": {
+    "es": "Preparador físico y analista de rivales · Entrenador: Thomas Christiansen",
+    "en": "Fitness coach and opposition analyst · Head coach: Thomas Christiansen"
+   },
+   "pts": {
+    "es": [
+     "Preparación física del primer equipo.",
+     "Análisis de rivales para el cuerpo técnico."
+    ],
+    "en": [
+     "First-team physical preparation.",
+     "Opposition analysis for the coaching staff."
+    ]
+   },
+   "chips": [],
+   "e": "usg",
+   "m": "USG",
+   "img": "usg-sesion.jpg",
+   "gal": [
+    {
+     "f": "usg-sesion.jpg",
+     "es": "Sesión con balón y control GPS",
+     "en": "Ball-based session with GPS monitoring"
+    },
+    {
+     "f": "usg-activacion.jpg",
+     "es": "Activación del grupo en el estadio",
+     "en": "Team activation at the stadium"
+    },
+    {
+     "f": "usg-prevencion.jpg",
+     "es": "Trabajo preventivo en el campo",
+     "en": "Preventive work on the pitch"
+    }
+   ]
+  },
+  {
+   "club": {
+    "es": "Selección de Panamá",
+    "en": "Panama national team"
+   },
+   "years": "2020–26",
+   "lvl": {
+    "es": "Selección",
+    "en": "National team"
+   },
+   "pill": {
+    "es": "Selección absoluta · CONCACAF",
+    "en": "Senior national team · CONCACAF"
+   },
+   "role": {
+    "es": "Preparador físico y sport scientist de la Federación · Entrenador: Thomas Christiansen",
+    "en": "Fitness coach and federation sport scientist · Head coach: Thomas Christiansen"
+   },
+   "pts": {
+    "es": [
+     "Subcampeón de la Copa Oro CONCACAF 2023.",
+     "Tres Final Four de la Liga de Naciones CONCACAF (subcampeón 2024–25).",
+     "Clasificación para el Mundial 2026."
+    ],
+    "en": [
+     "CONCACAF Gold Cup 2023 runners-up.",
+     "Three CONCACAF Nations League Final Fours (runners-up 2024–25).",
+     "Qualified for the 2026 World Cup."
+    ]
+   },
+   "chips": [
+    "GPS",
+    "Copa Oro / Gold Cup",
+    "Nations League",
+    "FIFA World Cup 2026"
+   ],
+   "e": "panama",
+   "m": "PAN",
+   "img": "retrato.jpg"
+  },
+  {
+   "club": {
+    "es": "Selección Española",
+    "en": "Spain national teams"
+   },
+   "years": "2026",
+   "lvl": {
+    "es": "Selección",
+    "en": "National team"
+   },
+   "pill": {
+    "es": "Sub-20 · Sub-19",
+    "en": "U20 · U19"
+   },
+   "role": {
+    "es": "Preparador físico · Septiembre–octubre 2026",
+    "en": "Fitness coach · September–October 2026"
+   },
+   "pts": {
+    "es": [
+     "Control de carga y GPS.",
+     "Protocolos de gimnasio."
+    ],
+    "en": [
+     "Load monitoring and GPS.",
+     "Gym protocols."
+    ]
+   },
+   "chips": [
+    "RFEF",
+    "Sub-20 / U20",
+    "Sub-19 / U19"
+   ],
+   "e": "rfef",
+   "m": "ESP",
+   "img": "campo.jpg"
+  }
+ ],
+ "earlier": [
+  {
+   "y": "2015–16",
+   "t": {
+    "es": "Programas físicos para jugadores chinos",
+    "en": "Physical programmes for Chinese players"
+   },
+   "s": {
+    "es": "Desarrollo de programas, charlas tácticas y clinics",
+    "en": "Programme design, tactical talks and clinics"
+   }
+  },
+  {
+   "y": "2011–12",
+   "t": {
+    "es": "C.D. Iruña · filial del C.A. Osasuna",
+    "en": "C.D. Iruña · C.A. Osasuna affiliate"
+   },
+   "s": {
+    "es": "Preparador físico · Tercera División",
+    "en": "Fitness coach · Tercera División"
+   }
+  },
+  {
+   "y": "2010–11",
+   "t": {
+    "es": "C.D. Numancia",
+    "en": "C.D. Numancia"
+   },
+   "s": {
+    "es": "Preparador físico · Tercera División",
+    "en": "Fitness coach · Tercera División"
+   }
+  },
+  {
+   "y": "2009–12",
+   "t": {
+    "es": "Selección Española de Fútbol para Sordos",
+    "en": "Spain Deaf national football team"
+   },
+   "s": {
+    "es": "Preparador físico · Juegos Olímpicos para Sordos, Taipéi",
+    "en": "Fitness coach · Deaflympics, Taipei"
+   }
+  },
+  {
+   "y": "2009–10",
+   "t": {
+    "es": "C.D. Tudelano · Juvenil",
+    "en": "C.D. Tudelano · U19"
+   },
+   "s": {
+    "es": "Entrenador · Campeón de liga y ascenso",
+    "en": "Head coach · League champions and promotion"
+   }
+  },
+  {
+   "y": "2008–09",
+   "t": {
+    "es": "C.D. Murchante",
+    "en": "C.D. Murchante"
+   },
+   "s": {
+    "es": "Preparador físico · Tercera División",
+    "en": "Fitness coach · Tercera División"
+   }
+  },
+  {
+   "y": "2005–08",
+   "t": {
+    "es": "Fundación C.A. Osasuna",
+    "en": "C.A. Osasuna Foundation"
+   },
+   "s": {
+    "es": "Entrenador · Alevín, Infantil y Cadete",
+    "en": "Coach · U12, U14 and U16"
+   }
+  }
+ ],
+ "wins": [
+  {
+   "y": "2023",
+   "t": {
+    "es": "Subcampeón de la Copa Oro",
+    "en": "Gold Cup runners-up"
+   },
+   "d": {
+    "es": "Medalla de plata con la Selección de Panamá.",
+    "en": "Silver medal with Panama."
+   }
+  },
+  {
+   "y": "2026",
+   "t": {
+    "es": "Clasificación para el Mundial",
+    "en": "World Cup qualification"
+   },
+   "d": {
+    "es": "Panamá, al Mundial de México, Canadá y EE. UU.",
+    "en": "Panama to the World Cup in Mexico, Canada and the USA."
+   }
+  },
+  {
+   "y": "2023 · 24 · 25",
+   "t": {
+    "es": "3 Final Four de la Liga de Naciones",
+    "en": "3 Nations League Final Fours"
+   },
+   "d": {
+    "es": "CONCACAF, con subcampeonato en 2024–25.",
+    "en": "CONCACAF, runners-up in 2024–25."
+   }
+  },
+  {
+   "y": "2016",
+   "t": {
+    "es": "Previa de la Europa League",
+    "en": "Europa League qualifying"
+   },
+   "d": {
+    "es": "Con el FC Banants de Armenia.",
+    "en": "With FC Banants, Armenia."
+   }
+  },
+  {
+   "y": "2015",
+   "t": {
+    "es": "Ascenso a Segunda B",
+    "en": "Promotion to Segunda B"
+   },
+   "d": {
+    "es": "Como primer entrenador del C.D. Izarra.",
+    "en": "As head coach of C.D. Izarra."
+   }
+  },
+  {
+   "y": "2010",
+   "t": {
+    "es": "Campeón de liga juvenil",
+    "en": "U19 league champions"
+   },
+   "d": {
+    "es": "Y ascenso con el C.D. Tudelano.",
+    "en": "And promotion with C.D. Tudelano."
+   }
+  }
+ ],
+ "degrees": [
+  {
+   "y": "2006–2009",
+   "t": {
+    "es": "Licenciatura en Ciencias de la Actividad Física y del Deporte",
+    "en": "Degree in Physical Activity and Sport Sciences"
+   },
+   "s": {
+    "es": "Especialidad en fútbol · Universidad de Zaragoza",
+    "en": "Football specialism · University of Zaragoza"
+   }
+  },
+  {
+   "y": "2012–2013",
+   "t": {
+    "es": "Máster en Preparación Física en Fútbol",
+    "en": "Master in Football Fitness Training"
+   },
+   "s": {
+    "es": "RFEF · Universidad de Castilla-La Mancha",
+    "en": "Spanish FA · University of Castilla-La Mancha"
+   }
+  },
+  {
+   "y": "2014",
+   "t": {
+    "es": "Máster en Prevención y Readaptación de Lesiones",
+    "en": "Master in Injury Prevention and Rehabilitation"
+   },
+   "s": {
+    "es": "Real Federación Española de Fútbol",
+    "en": "Spanish Football Federation"
+   }
+  }
+ ],
+ "certs": [
+  {
+   "y": "UEFA",
+   "t": {
+    "es": "Licencia de Entrenador UEFA Pro",
+    "en": "UEFA Pro coaching licence"
+   }
+  },
+  {
+   "y": "UKSCA",
+   "t": {
+    "es": "Acreditación UKSCA",
+    "en": "UKSCA accreditation"
+   }
+  },
+  {
+   "y": "2007",
+   "t": {
+    "es": "Experto Universitario en Entrenamiento Deportivo · Comité Olímpico Español",
+    "en": "University Expert in Sports Training · Spanish Olympic Committee"
+   }
+  },
+  {
+   "y": "1999–2002",
+   "t": {
+    "es": "Diplomatura en Magisterio de Educación Física · Universidad de La Rioja",
+    "en": "Teaching degree in Physical Education · University of La Rioja"
+   }
+  },
+  {
+   "y": "FNF",
+   "t": {
+    "es": "Director metodológico · Federación Navarra de Fútbol",
+    "en": "Methodology director · Navarre Football Federation"
+   }
+  },
+  {
+   "y": "AEFM",
+   "t": {
+    "es": "Entrenador Nacional de Fisicoculturismo y Musculación",
+    "en": "National Bodybuilding and Strength Coach"
+   }
+  }
+ ],
+ "tools": [
+  {
+   "t": {
+    "es": "Monitorización de la carga",
+    "en": "Load monitoring"
+   },
+   "d": {
+    "es": "GPS y frecuencia cardiaca en entrenamiento y partido.",
+    "en": "GPS and heart rate in training and matches."
+   },
+   "c": [
+    "GPS",
+    "Polar Team2",
+    "Inmotio"
+   ]
+  },
+  {
+   "t": {
+    "es": "Evaluación y fuerza",
+    "en": "Assessment and strength"
+   },
+   "d": {
+    "es": "Perfil físico individual y control del trabajo de fuerza.",
+    "en": "Individual physical profile and strength-training control."
+   },
+   "c": [
+    "Encoder · VBT",
+    {
+     "es": "Plataformas de salto",
+     "en": "Jump platforms"
+    }
+   ]
+  },
+  {
+   "t": {
+    "es": "Análisis de vídeo y datos",
+    "en": "Video and data analysis"
+   },
+   "d": {
+    "es": "Análisis de partidos, rivales y del proceso de entrenamiento.",
+    "en": "Match, opposition and training-process analysis."
+   },
+   "c": [
+    "Sportscode",
+    "Nacsport",
+    "Longomatch",
+    "Instat Scout",
+    "Prozone",
+    "Mediacoach"
+   ]
+  }
+ ],
+ "principles": [
+  {
+   "t": {
+    "es": "Planificación",
+    "en": "Planning"
+   },
+   "d": {
+    "es": "Organizar la temporada y cada microciclo según el calendario, el modelo de juego y el estado de cada jugador.",
+    "en": "Organising the season and every microcycle around the fixture list, the game model and each player's status."
+   }
+  },
+  {
+   "t": {
+    "es": "Entrenamiento optimizador",
+    "en": "Optimising training"
+   },
+   "d": {
+    "es": "Tareas con balón que reproducen las exigencias del partido. Es el centro del trabajo.",
+    "en": "Ball-based tasks that reproduce match demands. They are the core of the work."
+   }
+  },
+  {
+   "t": {
+    "es": "Entrenamiento coadyuvante",
+    "en": "Supporting training"
+   },
+   "d": {
+    "es": "Fuerza y trabajo preventivo individualizado para sostener lo que se entrena jugando.",
+    "en": "Individualised strength and preventive work to support what is trained through play."
+   }
+  },
+  {
+   "t": {
+    "es": "Control de la carga",
+    "en": "Load monitoring"
+   },
+   "d": {
+    "es": "GPS y datos para ajustar cada sesión y llegar en el mejor estado al partido.",
+    "en": "GPS and data to adjust every session and peak for match day."
+   }
+  },
+  {
+   "t": {
+    "es": "Prevención y readaptación",
+    "en": "Prevention and return to play"
+   },
+   "d": {
+    "es": "Reducir el riesgo de lesión y guiar la vuelta del jugador a la competición.",
+    "en": "Reducing injury risk and guiding the player back to competition."
+   }
+  },
+  {
+   "t": {
+    "es": "Desarrollo individual",
+    "en": "Individual development"
+   },
+   "d": {
+    "es": "Un plan de desarrollo para cada jugador según su posición, sus necesidades y su historia.",
+    "en": "A development plan for each player based on position, needs and history."
+   }
+  }
+ ],
+ "featured": [
+  {
+   "k": "doc",
+   "t": {
+    "es": "Metodología de entrenamiento",
+    "en": "Training methodology"
+   },
+   "d": {
+    "es": "Mi forma de planificar y estructurar el entrenamiento, del modelo de juego a la sesión.",
+    "en": "How I plan and structure training, from the game model to each session."
+   },
+   "u": "https://drive.google.com/file/d/1Dpk_Hi6qfCwqQCMutJIcXk5bar3ohhgI/view?usp=sharing"
+  },
+  {
+   "k": "video",
+   "t": {
+    "es": "Entrenamiento coadyuvante y optimizador",
+    "en": "Supporting and optimising training"
+   },
+   "d": {
+    "es": "Vídeo explicativo.",
+    "en": "Explainer video."
+   },
+   "u": "https://www.youtube.com/watch?v=M-j4EvxpPwU&t=290s"
+  },
+  {
+   "k": "video",
+   "t": {
+    "es": "Metodología de las sesiones",
+    "en": "Session methodology"
+   },
+   "d": {
+    "es": "Vídeo sobre cómo diseño y organizo las sesiones.",
+    "en": "Video on how I design and organise sessions."
+   },
+   "u": "https://www.youtube.com/watch?v=otDW1pq43-M"
+  },
+  {
+   "k": "doc",
+   "t": {
+    "es": "Plan de Desarrollo Individual del Jugador",
+    "en": "Individual Player Development Plan"
+   },
+   "d": {
+    "es": "Proyecto para planificar el desarrollo de cada jugador.",
+    "en": "A project to plan each player's development."
+   },
+   "u": "https://drive.google.com/file/d/1ghJMIR9Qr7kQEtohwoRjBs5C0P6-yTcx/view?usp=sharing"
+  },
+  {
+   "k": "doc",
+   "t": {
+    "es": "Ejemplo de informe de microciclo",
+    "en": "Sample microcycle report"
+   },
+   "d": {
+    "es": "Así reporto la semana de trabajo al cuerpo técnico.",
+    "en": "How I report the training week to the coaching staff."
+   },
+   "u": "https://drive.google.com/file/d/1HLEsaFgeImRxZ4N6b45tfsXAd5TvElCd/view?usp=drive_link"
+  }
+ ],
+ "docs": [
+  {
+   "t": {
+    "es": "Estudio: Octagonal – Mundial 2022",
+    "en": "Study: CONCACAF Octagonal – 2022 World Cup"
+   },
+   "k": "PDF",
+   "u": "https://drive.google.com/file/d/1pEDC5pe4cnGmBr5iR-W1rdGSNW-A5BxI/view?usp=sharing"
+  },
+  {
+   "t": {
+    "es": "Estudio: El camino al Mundial 2026",
+    "en": "Study: The road to the 2026 World Cup"
+   },
+   "k": "PDF",
+   "u": "https://drive.google.com/file/d/11OIFOOsv1JKCodCRMIJ-kMYESv95Cj0m/view?usp=drive_link"
+  },
+  {
+   "t": {
+    "es": "Estudio: Lesiones en una selección nacional",
+    "en": "Study: Injuries in a national team"
+   },
+   "k": "PDF",
+   "u": "https://drive.google.com/file/d/12wIXuql9BQVVMO-UWEnFq2qW82bCqxBX/view?usp=sharing"
+  }
+ ],
+ "talks": [
+  {
+   "y": "2025",
+   "t": {
+    "es": "Jornadas de actualización y reciclaje",
+    "en": "Coach update sessions"
+   },
+   "d": {
+    "es": "Federación Aragonesa de Fútbol · febrero de 2025.",
+    "en": "Aragon Football Federation · February 2025."
+   },
+   "u": "https://x.com/futbolaragon/status/1889263141277630934"
+  },
+  {
+   "y": "2021",
+   "t": {
+    "es": "«Planificación en una selección nacional»",
+    "en": "\"Planning in a national team\""
+   },
+   "d": {
+    "es": "Congreso Construyendo Fútbol · noviembre de 2021.",
+    "en": "Construyendo Fútbol congress · November 2021."
+   },
+   "u": "https://construyendofutbol.com/congreso"
+  },
+  {
+   "y": "2021",
+   "t": {
+    "es": "Curso «Experto en Preparación Física»",
+    "en": "\"Fitness Training Expert\" course"
+   },
+   "d": {
+    "es": "Ponente en Cented Academy · octubre de 2021.",
+    "en": "Lecturer at Cented Academy · October 2021."
+   },
+   "u": "https://centedacademy.com/profesor/christian-beguer/"
+  },
+  {
+   "y": "2020",
+   "t": {
+    "es": "«Entrenamiento funcional y microciclo competitivo»",
+    "en": "\"Functional training and the competitive microcycle\""
+   },
+   "d": {
+    "es": "Federación Griega de Fútbol · mayo de 2020.",
+    "en": "Hellenic Football Federation · May 2020."
+   }
+  },
+  {
+   "y": "",
+   "t": {
+    "es": "Curso de Preparación Física en Fútbol",
+    "en": "Football Fitness Training course"
+   },
+   "d": {
+    "es": "Ponente en Construyendo Fútbol.",
+    "en": "Lecturer at Construyendo Fútbol."
+   },
+   "u": "https://construyendofutbol.com/cursos/preparacion-fisica-en-futbol"
+  },
+  {
+   "y": "",
+   "t": {
+    "es": "Jornadas de formación de técnicos",
+    "en": "Coach education days"
+   },
+   "d": {
+    "es": "Ponente en varias jornadas de CENETED.",
+    "en": "Speaker at several CENETED sessions."
+   }
+  }
+ ]
+}

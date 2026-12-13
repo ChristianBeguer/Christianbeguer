@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel de edición · Christian Beguer</title>
+<link rel="icon" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* Panel privado para editar los textos de la web.
+   Lee y guarda content.json en GitHub con un token personal guardado solo en este navegador. */
+:root{color-scheme:dark;--bg:#0d0d0f;--card:#17171b;--card2:#1d1d22;--line:#2a2a31;--ink:#f4f3f1;--mut:#a6a4a0;--acc:#ff6a1a;--acc-ink:#1a0a00;--ok:#3ccf7a;--bad:#ff5a5a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Archivo,system-ui,sans-serif}
+a{color:var(--acc)}
+header{position:sticky;top:0;z-index:5;background:rgba(13,13,15,.95);border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.mono{width:36px;height:36px;border-radius:9px;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-weight:800}
+.bar b{font-size:16px}
+.bar .sp{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:0 16px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Archivo,sans-serif;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.btn.sm{min-height:34px;padding:0 10px;font-size:13px}
+.btn.danger{color:var(--bad)}
+.btn:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tabs{max-width:1100px;margin:0 auto;padding:0 16px 10px;display:flex;gap:6px;overflow-x:auto}
+.tabs button{flex:none;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mut);font:600 13px Archivo,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 120px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:20px;margin:28px 0 12px}
+.help{color:var(--mut);margin:0 0 18px;max-width:70ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+.card .top{display:flex;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.card .top strong{flex:1;font-size:15px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.f{margin-bottom:12px}
+.f>label,.lab{display:block;font-size:12px;font-weight:600;color:var(--mut);margin-bottom:4px}
+.lang{font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--acc);margin-bottom:3px;display:block}
+input,textarea,select{width:100%;background:var(--card2);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:9px 11px;font:15px/1.45 Archivo,sans-serif}
+textarea{resize:vertical;min-height:44px}
+.hint{font-size:12px;color:var(--mut);margin-top:3px}
+.sub{border-left:2px solid var(--line);padding-left:12px;margin:8px 0 12px}
+.save{position:fixed;left:0;right:0;bottom:0;z-index:5;background:rgba(13,13,15,.97);border-top:1px solid var(--line)}
+.save .bar{justify-content:flex-end}
+#status{color:var(--mut);font-size:14px;margin-right:auto}
+#status.ok{color:var(--ok)}#status.bad{color:var(--bad)}#status.dirty{color:var(--acc)}
+.login{max-width:640px;margin:40px auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.login ol{padding-left:20px;color:var(--ink)}.login li{margin:6px 0}
+code{background:var(--card2);padding:1px 6px;border-radius:5px}
+.thumb{width:72px;height:52px;object-fit:cover;border-radius:6px;border:1px solid var(--line);display:block;margin-top:6px}
+[hidden]{display:none!important}
+@media(max-width:700px){.row2{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="bar"><span class="mono">CB</span><b>Panel de edición</b><span class="sp"></span>
+  <a class="btn sm" href="./" target="_blank" rel="noopener">Ver la web ↗</a>
+  <button class="btn sm" id="logout" type="button" hidden>Desconectar</button></div>
+ <nav class="tabs" id="tabs" hidden></nav>
+</header>
+<main id="app"></main>
+<div class="save" id="savebar" hidden><div class="bar"><span id="status">Sin cambios</span>
+ <button class="btn" id="undo" type="button">Descartar cambios</button>
+ <button class="btn pri" id="save" type="button">Guardar y publicar</button></div></div>
+
+<script>
+{
+const OWNER='ChristianBeguer',REPO='christianbeguer',BRANCH='main',FILE='content.json';
+const API=`https://api.github.com/repos/${OWNER}/${REPO}/contents/${FILE}`;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let token='';try{token=localStorage.getItem('cb_token')||''}catch(e){}
+let C=null,orig='',sha='',tab='texts';
+
+const TABS=[
+ ['texts','Textos generales','Títulos, párrafos, botones y menú de la web. A la izquierda en español y a la derecha en inglés.'],
+ ['stages','Trayectoria','Cada etapa de la línea de tiempo. El orden aquí es el orden en la web.'],
+ ['earlier','Etapas anteriores','Lista desplegable de etapas antes de 2015.'],
+ ['wins','Logros','Tarjetas de la sección Logros.'],
+ ['degrees','Formación','Las tres tarjetas de titulaciones principales.'],
+ ['certs','Titulaciones y cargos','Lista de otras titulaciones y cargos.'],
+ ['tools','Herramientas','Bloques de herramientas con sus etiquetas.'],
+ ['principles','Principios','Las tarjetas de principios de la metodología.'],
+ ['featured','Mi trabajo','Tarjetas destacadas con documentos y vídeos. Tipo: doc o video.'],
+ ['docs','Estudios','Enlaces a estudios.'],
+ ['talks','Docencia','Charlas, cursos y formaciones.'],
+ ['contact','Contacto','Email que aparece en la web y al que llegan los mensajes del formulario.']
+];
+const LABEL={m:'Iniciales (si no hay escudo)',e:'Escudo (nombre del archivo en img/escudos, sin .png)',club:'Club o selección',years:'Años',lvl:'Categoría',pill:'Etiqueta destacada',role:'Cargo',pts:'Puntos (uno por línea)',chips:'Etiquetas (una por línea)',img:'Foto principal (archivo en img/)',gal:'Galería de fotos',f:'Archivo de la foto (en img/)',t:'Título',d:'Descripción',s:'Detalle',y:'Año o fechas',u:'Enlace (URL)',k:'Tipo',c:'Etiquetas (una por línea)'};
+const TITLE=(it)=>{const v=it.club||it.t||it.y||'';return typeof v==='object'?(v.es||''):v};
+
+/* ── GitHub ── */
+const b64dec=b=>new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+const b64enc=s=>{const bytes=new TextEncoder().encode(s);let bin='';for(let i=0;i<bytes.length;i+=0x8000)bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000));return btoa(bin)};
+const gh=(method,body)=>fetch(API+(method==='GET'?`?ref=${BRANCH}&t=${Date.now()}`:''),{method,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:body?JSON.stringify(body):undefined,cache:'no-store'});
+
+async function load(){
+ status('Cargando…');
+ const r=await gh('GET');
+ if(r.status===401||r.status===403){logout();showLogin('El token no es válido o no tiene permiso sobre el repositorio. Revisa los pasos y vuelve a pegarlo.');return}
+ if(!r.ok){showLogin('No se ha podido leer la web ('+r.status+'). Inténtalo de nuevo en un momento.');return}
+ const j=await r.json();sha=j.sha;orig=b64dec(j.content);C=JSON.parse(orig);
+ $('tabs').hidden=false;$('savebar').hidden=false;$('logout').hidden=false;
+ renderTabs();render();status('Sin cambios');
+}
+async function save(){
+ const btn=$('save');btn.disabled=true;status('Guardando…');
+ const text=JSON.stringify(C,null,1)+'\n';
+ try{
+  const r=await gh('PUT',{message:'Editar textos desde el panel',content:b64enc(text),sha,branch:BRANCH});
+  if(r.status===409){status('Alguien cambió la web mientras editabas. Pulsa «Descartar cambios» para recargar y repite el cambio.','bad');return}
+  if(!r.ok){status('No se ha podido guardar ('+r.status+').','bad');return}
+  const j=await r.json();sha=j.content.sha;orig=text;
+  status('Publicado ✓ Se verá en la web en 1–2 minutos.','ok');
+ }catch(e){status('Sin conexión. No se ha guardado.','bad')}
+ finally{btn.disabled=false}
+}
+
+/* ── interfaz ── */
+function status(t,cls){const s=$('status');s.textContent=t;s.className=cls||''}
+function dirty(){status('Cambios sin guardar','dirty')}
+function showLogin(msg){
+ $('tabs').hidden=true;$('savebar').hidden=true;
+ $('app').innerHTML=`<div class="login"><h1>Conectar el panel</h1>
+ <p class="help">Solo hace falta una vez en cada ordenador o móvil. El token se guarda únicamente en este navegador.</p>
+ ${msg?`<p style="color:var(--bad)">${esc(msg)}</p>`:''}
+ <ol>
+  <li>Entra en GitHub y abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Crear token (fine-grained)</a>.</li>
+  <li>Nombre: <code>Panel web</code>. Caducidad: la que prefieras (por ejemplo, 1 año).</li>
+  <li>En <b>Repository access</b> elige <b>Only select repositories</b> → <code>christianbeguer</code>.</li>
+  <li>En <b>Permissions → Repository permissions → Contents</b> elige <b>Read and write</b>.</li>
+  <li>Pulsa <b>Generate token</b>, cópialo y pégalo aquí.</li>
+ </ol>
+ <div class="f"><label for="tk">Token de GitHub</label><input id="tk" type="password" autocomplete="off" placeholder="github_pat_…"></div>
+ <button class="btn pri" id="go" type="button">Conectar</button></div>`;
+ $('go').onclick=()=>{token=$('tk').value.trim();if(!token)return;try{localStorage.setItem('cb_token',token)}catch(e){}load()};
+}
+function logout(){token='';try{localStorage.removeItem('cb_token')}catch(e){}}
+function renderTabs(){$('tabs').innerHTML=TABS.map(([k,n])=>`<button type="button" role="tab" data-t="${k}" aria-selected="${k===tab}">${n}</button>`).join('')}
+
+const isBi=v=>v&&typeof v==='object'&&!Array.isArray(v)&&('es' in v||'en' in v)&&Object.keys(v).every(k=>k==='es'||k==='en'||k==='sec');
+function field(path,key,v){
+ const lab=LABEL[key]||key,p=JSON.stringify(path);
+ if(isBi(v)){
+  const lines=Array.isArray(v.es)||Array.isArray(v.en);
+  const val=x=>lines?(x||[]).join('\n'):(x||'');
+  const rows=x=>Math.max(lines?3:1,Math.ceil(String(val(x)).length/60));
+  return `<div class="f"><span class="lab">${esc(lab)}</span><div class="row2">
+   <div><span class="lang">ESPAÑOL</span><textarea rows="${rows(v.es)}" data-p='${esc(JSON.stringify([...path,'es']))}' data-lines="${lines}">${esc(val(v.es))}</textarea></div>
+   <div><span class="lang">ENGLISH</span><textarea rows="${rows(v.en)}" data-p='${esc(JSON.stringify([...path,'en']))}' data-lines="${lines}">${esc(val(v.en))}</textarea></div></div></div>`;
+ }
+ if(Array.isArray(v)&&v.every(x=>typeof x==='string'||isBi(x))){
+  if(v.some(isBi))return `<div class="f"><span class="lab">${esc(lab)}</span>${v.map((x,i)=>typeof x==='string'?`<input data-p='${esc(JSON.stringify([...path,i]))}' value="${esc(x)}">`:field([...path,i],'',x)).join('')}</div>`;
+  return `<div class="f"><label>${esc(lab)}</label><textarea rows="${Math.max(2,v.length)}" data-p='${esc(p)}' data-lines="true">${esc(v.join('\n'))}</textarea></div>`;
+ }
+ if(Array.isArray(v)){ /* galería */
+  return `<div class="f"><span class="lab">${esc(lab)}</span>${v.map((g,i)=>`<div class="sub">${field([...path,i,'f'],'f',g.f||'')}${field([...path,i],'Pie de foto',{es:g.es,en:g.en})}${g.f?`<img class="thumb" src="img/${esc(g.f)}" alt="">`:''}</div>`).join('')||'<p class="hint">Sin fotos. Pídeselas a Claude para añadirlas.</p>'}</div>`;
+ }
+ const long=String(v).length>60;
+ return `<div class="f"><label>${esc(lab)}</label>${long?`<textarea rows="2" data-p='${esc(p)}'>${esc(v)}</textarea>`:`<input data-p='${esc(p)}' value="${esc(v)}">`}${key==='img'&&v?`<img class="thumb" src="img/${esc(v)}" alt="">`:''}</div>`;
+}
+function render(){
+ const [k,n,h]=TABS.find(t=>t[0]===tab);let html=`<h1>${esc(n)}</h1><p class="help">${esc(h)}</p>`;
+ if(k==='texts'){
+  const groups={};Object.entries(C.texts).forEach(([key,t])=>{(groups[t.sec]=groups[t.sec]||[]).push(key)});
+  html+=Object.entries(groups).map(([sec,keys])=>`<h2>${esc(sec)}</h2>`+keys.map(key=>`<div class="card">${field(['texts',key],'',{es:C.texts[key].es,en:C.texts[key].en})}</div>`).join('')).join('');
+ }else if(k==='contact'){
+  html+=`<div class="card">${field(['email'],'Email',C.email||'')}</div>`;
+ }else{
+  const list=C[k]||[];
+  html+=list.map((it,i)=>`<div class="card"><div class="top"><strong>${i+1}. ${esc(TITLE(it))}</strong>
+   <button class="btn sm" type="button" data-mv="${i}" data-d="-1" ${i===0?'disabled':''} aria-label="Subir">↑</button>
+   <button class="btn sm" type="button" data-mv="${i}" data-d="1" ${i===list.length-1?'disabled':''} aria-label="Bajar">↓</button>
+   <button class="btn sm danger" type="button" data-del="${i}">Eliminar</button></div>
+   ${Object.keys(it).map(key=>field([k,i,key],key,it[key])).join('')}</div>`).join('');
+  html+=`<button class="btn" type="button" id="add">+ Añadir nuevo</button>`;
+ }
+ $('app').innerHTML=html;
+ const add=$('add');if(add)add.onclick=()=>{const list=C[k];list.push(blank(list[list.length-1]||{t:{es:'',en:''}}));dirty();render();scrollTo(0,document.body.scrollHeight)};
+}
+function blank(v){
+ if(typeof v==='string')return '';
+ if(Array.isArray(v))return v.length&&typeof v[0]==='object'&&!isBi(v[0])?[]:[];
+ if(v&&typeof v==='object'){const o={};for(const k in v)o[k]=blank(v[k]);return o}
+ return v;
+}
+function setAt(path,val){
+ if(path[0]==='texts'){C.texts[path[1]][path[2]]=val;return}
+ let o=C;for(let i=0;i<path.length-1;i++)o=o[path[i]];o[path[path.length-1]]=val;
+}
+$('app').addEventListener('input',e=>{
+ const el=e.target;if(!el.dataset.p)return;
+ let val=el.value;if(el.dataset.lines==='true')val=val.split('\n').map(x=>x.trim()).filter(Boolean);
+ setAt(JSON.parse(el.dataset.p),val);dirty();
+});
+$('app').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||!C)return;const list=C[tab];
+ if(b.dataset.mv!==undefined){const i=+b.dataset.mv,j=i+(+b.dataset.d);[list[i],list[j]]=[list[j],list[i]];dirty();render()}
+ if(b.dataset.del!==undefined){const i=+b.dataset.del;if(b.dataset.sure){list.splice(i,1);dirty();render()}else{b.dataset.sure='1';b.textContent='¿Seguro? Pulsa otra vez'}}
+});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;renderTabs();render();scrollTo(0,0)});
+$('save').onclick=save;
+$('undo').onclick=()=>{load()};
+$('logout').onclick=()=>{logout();$('logout').hidden=true;showLogin()};
+addEventListener('beforeunload',e=>{if(C&&JSON.stringify(C,null,1)+'\n'!==orig&&$('status').className==='dirty'){e.preventDefault();e.returnValue=''}});
+if(token)load();else showLogin();
+}
+</script>
+</body>
+</html>
