@@ -15,6 +15,9 @@
 <meta property="og:image" content="https://christianbeguer.github.io/Christianbeguer/img/og.jpg">
 <meta property="og:url" content="https://christianbeguer.github.io/Christianbeguer/">
 <link rel="canonical" href="https://christianbeguer.github.io/Christianbeguer/">
+<link rel="alternate" hreflang="es" href="https://christianbeguer.github.io/Christianbeguer/">
+<link rel="alternate" hreflang="en" href="https://christianbeguer.github.io/Christianbeguer/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://christianbeguer.github.io/Christianbeguer/">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
@@ -484,7 +487,7 @@ const setLang=l=>{L=l;document.documentElement.lang=l;
  document.querySelectorAll('[data-en-alt]').forEach(el=>{if(el.dataset.esAlt===undefined)el.dataset.esAlt=el.alt;el.alt=l==='en'?el.dataset.enAlt:el.dataset.esAlt;});
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
  $('note').textContent='';render();
- try{localStorage.setItem('lang',l)}catch(e){}};
+ try{const u=new URL(location.href);if(l==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u)}catch(e){}};
 $('tl').addEventListener('click',e=>{const b=e.target.closest('.stg');if(b){sel=+b.dataset.i;renderDetail();}});
 $('tl').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;sel=(sel+(e.key==='ArrowRight'?1:-1)+STAGES.length)%STAGES.length;renderDetail();document.querySelectorAll('.stg')[sel].focus();});
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
@@ -498,8 +501,10 @@ $('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
 const secs=['inicio','trayectoria','sobre-mi','metodologia','formacion','contacto'].map($);
 const spy=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));}),{rootMargin:'-45% 0px -50% 0px'});
 secs.forEach(s=>s&&spy.observe(s));
-let saved='es';try{saved=localStorage.getItem('lang')||'es'}catch(e){}
-setLang(saved==='en'?'en':'es');
+/* Idioma: siempre español por defecto; inglés solo con el botón ENG o con el enlace ?lang=en */
+try{localStorage.removeItem('lang')}catch(e){}
+let start='es';try{if(new URLSearchParams(location.search).get('lang')==='en')start='en'}catch(e){}
+setLang(start);
 }
 </script>
 </body>
