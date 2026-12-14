@@ -88,7 +88,7 @@ const TABS=[
  ['featured','Mi trabajo','Tarjetas destacadas con documentos y vídeos. Tipo: doc o video.'],
  ['docs','Estudios','Enlaces a estudios.'],
  ['talks','Docencia','Charlas, cursos y formaciones.'],
- ['contact','Contacto','Email que aparece en la web y al que llegan los mensajes del formulario.']
+ ['contact','Contacto','Email de la web y enlace del botón «Descargar CV».']
 ];
 const LABEL={m:'Iniciales (si no hay escudo)',e:'Escudo (nombre del archivo en img/escudos, sin .png)',club:'Club o selección',years:'Años',lvl:'Categoría',pill:'Etiqueta destacada',role:'Cargo',pts:'Puntos (uno por línea)',chips:'Etiquetas (una por línea)',img:'Foto principal (archivo en img/)',gal:'Galería de fotos',f:'Archivo de la foto (en img/)',t:'Título',d:'Descripción',s:'Detalle',y:'Año o fechas',u:'Enlace (URL)',k:'Tipo',c:'Etiquetas (una por línea)'};
 const TITLE=(it)=>{const v=it.club||it.t||it.y||'';return typeof v==='object'?(v.es||''):v};
@@ -169,7 +169,7 @@ function render(){
   const groups={};Object.entries(C.texts).forEach(([key,t])=>{(groups[t.sec]=groups[t.sec]||[]).push(key)});
   html+=Object.entries(groups).map(([sec,keys])=>`<h2>${esc(sec)}</h2>`+keys.map(key=>`<div class="card">${field(['texts',key],'',{es:C.texts[key].es,en:C.texts[key].en})}</div>`).join('')).join('');
  }else if(k==='contact'){
-  html+=`<div class="card">${field(['email'],'Email',C.email||'')}</div>`;
+  html+=`<div class="card">${field(['email'],'Email',C.email||'')}${field(['cv'],'Enlace del botón «Descargar CV» (archivo en docs/ o una URL, por ejemplo de Google Drive)',C.cv||'')}</div>`;
  }else{
   const list=C[k]||[];
   html+=list.map((it,i)=>`<div class="card"><div class="top"><strong>${i+1}. ${esc(TITLE(it))}</strong>

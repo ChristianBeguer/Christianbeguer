@@ -370,7 +370,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
    <div class="social">
     <a href="https://www.linkedin.com/in/christianbeguer/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="http://preparadorfisicochristianbeguer.blogspot.com/" target="_blank" rel="noopener">Blog</a>
-    <a href="#" data-k="contacto.7" data-en="Download CV">Descargar CV</a>
+    <a id="cvlink" href="docs/CV_Christian_Beguer_Baigorri.pdf" target="_blank" rel="noopener" data-k="contacto.7" data-en="Download CV">Descargar CV</a>
    </div>
    <div class="direct">
     <p><span>Email</span><br><a id="mail" href="mailto:gutividal@hotmail.com">gutividal@hotmail.com</a></p>
@@ -455,6 +455,7 @@ try{localStorage.removeItem('lang')}catch(e){}
 let start='es';try{if(new URLSearchParams(location.search).get('lang')==='en')start='en'}catch(e){}
 const applyContent=C=>{
  STAGES=C.stages||[];EARLIER=C.earlier||[];WINS=C.wins||[];DEGREES=C.degrees||[];CERTS=C.certs||[];TOOLS=C.tools||[];PRINCIPLES=C.principles||[];FEATURED=C.featured||[];DOCS=C.docs||[];TALKS=C.talks||[];
+ if(C.cv){$('cvlink').href=C.cv;}
  if(C.email){EMAIL=C.email;const m=$('mail');m.href='mailto:'+EMAIL;m.textContent=EMAIL;}
  document.querySelectorAll('[data-k]').forEach(el=>{const t=(C.texts||{})[el.dataset.k];if(t){el.dataset.es=t.es;el.dataset.en=t.en;}});
  if(sel>=STAGES.length)sel=Math.max(0,STAGES.length-2);
