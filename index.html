@@ -404,7 +404,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 {
 /* ── CONTENIDO EDITABLE ── cada texto: {es:'…', en:'…'} */
 /* Todo el contenido (textos, trayectoria, logros…) está en content.json y se edita desde editar.html */
-let STAGES=[],EARLIER=[],WINS=[],DEGREES=[],CERTS=[],TOOLS=[],PRINCIPLES=[],FEATURED=[],DOCS=[],TALKS=[],EMAIL='gutividal@hotmail.com';
+let STAGES=[],EARLIER=[],WINS=[],DEGREES=[],CERTS=[],TOOLS=[],PRINCIPLES=[],FEATURED=[],DOCS=[],TALKS=[],EMAIL='gutividal@hotmail.com',CV={es:'docs/CV_Christian_Beguer_Baigorri.pdf',en:'docs/CV_Christian_Beguer_Baigorri_EN.pdf'};
 
 /* ── LÓGICA ── */
 let L='es',sel=3;
@@ -434,7 +434,7 @@ const setLang=l=>{L=l;document.documentElement.lang=l;
  document.querySelectorAll('[data-en]').forEach(el=>{if(el.dataset.es===undefined)el.dataset.es=el.innerHTML;el.innerHTML=l==='en'?el.dataset.en:el.dataset.es;});
  document.querySelectorAll('[data-en-alt]').forEach(el=>{if(el.dataset.esAlt===undefined)el.dataset.esAlt=el.alt;el.alt=l==='en'?el.dataset.enAlt:el.dataset.esAlt;});
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
- $('note').textContent='';render();
+ $('note').textContent='';$('cvlink').href=CV[l];render();
  try{const u=new URL(location.href);if(l==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u)}catch(e){}};
 $('detail').addEventListener('click',e=>{const b=e.target.closest('.gal button');if(!b)return;const g=STAGES[sel].gal[+b.dataset.g];$('dimg').src='img/'+g.f;$('dimg').alt=tx(g);$('dcap').textContent=tx(g);document.querySelectorAll('.gal button').forEach(x=>x.setAttribute('aria-pressed',x===b));});
 $('tl').addEventListener('click',e=>{const b=e.target.closest('.stg');if(b){sel=+b.dataset.i;renderDetail();}});
@@ -455,7 +455,7 @@ try{localStorage.removeItem('lang')}catch(e){}
 let start='es';try{if(new URLSearchParams(location.search).get('lang')==='en')start='en'}catch(e){}
 const applyContent=C=>{
  STAGES=C.stages||[];EARLIER=C.earlier||[];WINS=C.wins||[];DEGREES=C.degrees||[];CERTS=C.certs||[];TOOLS=C.tools||[];PRINCIPLES=C.principles||[];FEATURED=C.featured||[];DOCS=C.docs||[];TALKS=C.talks||[];
- if(C.cv){$('cvlink').href=C.cv;}
+ CV={es:C.cv||CV.es,en:C.cv_en||C.cv||CV.en};
  if(C.email){EMAIL=C.email;const m=$('mail');m.href='mailto:'+EMAIL;m.textContent=EMAIL;}
  document.querySelectorAll('[data-k]').forEach(el=>{const t=(C.texts||{})[el.dataset.k];if(t){el.dataset.es=t.es;el.dataset.en=t.en;}});
  if(sel>=STAGES.length)sel=Math.max(0,STAGES.length-2);

@@ -169,7 +169,7 @@ function render(){
   const groups={};Object.entries(C.texts).forEach(([key,t])=>{(groups[t.sec]=groups[t.sec]||[]).push(key)});
   html+=Object.entries(groups).map(([sec,keys])=>`<h2>${esc(sec)}</h2>`+keys.map(key=>`<div class="card">${field(['texts',key],'',{es:C.texts[key].es,en:C.texts[key].en})}</div>`).join('')).join('');
  }else if(k==='contact'){
-  html+=`<div class="card">${field(['email'],'Email',C.email||'')}${field(['cv'],'Enlace del botón «Descargar CV» (archivo en docs/ o una URL, por ejemplo de Google Drive)',C.cv||'')}</div>`;
+  html+=`<div class="card">${field(['email'],'Email',C.email||'')}${field(['cv'],'CV en español: enlace del botón «Descargar CV» (archivo en docs/ o una URL)',C.cv||'')}${field(['cv_en'],'CV en inglés: enlace del botón «Download CV» (archivo en docs/ o una URL)',C.cv_en||'')}</div>`;
  }else{
   const list=C[k]||[];
   html+=list.map((it,i)=>`<div class="card"><div class="top"><strong>${i+1}. ${esc(TITLE(it))}</strong>
